@@ -12,6 +12,7 @@
     body {
         font-family: 'Poppins', sans-serif;
     }
+    
     </style>
 
 
@@ -19,10 +20,10 @@
 <body>
 
     <!-- NAVBAR -->
-    <div class="container">
+    <div class="container-fluid">
         <div class="row">
             <div class="cols-md-12">
-                    <nav class="navbar navbar-expand-lg bg-primary bg-gradient my-4 shadow rounded-3">
+                    <nav class="navbar navbar-expand-lg bg-primary bg-gradient my-4 shadow">
                         <div class="container-fluid">
                             <a class="navbar-brand" href="#"><img src="img/logosmk.png" alt="Bootstrap" width="50" height="50"></a>
                                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -42,4 +43,5 @@
                         </div>
                     </nav>
             </div>
+        </div>
         </div>

@@ -7,12 +7,13 @@
         </div><br><br>
 
         <!-- sambutan -->
+        <div class="container">
         <div class="row">
             <div class="col-6">
                 <img src="img/kepsek.jpeg" alt="sejarah sekolah" width="500" height="500" class="rounded-full shadow-lg" style="border-radius: 50%; object-fit: cover;">
             </div>
             <div class="col-6">
-                <h2 class="font-bold">Sambutan Kepala Sekolah SMKN 4 Tasikmalaya</h2><br>
+                <h2 class="fw-bold">Sambutan Kepala Sekolah SMKN 4 Tasikmalaya</h2><br>
                 <p>Assalamu’alaikum warahmatullahi wabarakatuh,</p>
                 <p>Salam sejahtera bagi kita semua. Puji syukur kita panjatkan ke hadirat Allah SWT atas segala limpahan rahmat dan karunia‑Nya. Dengan penuh rasa bangga, saya menyampaikan sambutan hangat kepada seluruh pengunjung website resmi SMKN 4 Tasikmalaya.</p>
                 <p>Website ini kami hadirkan sebagai media informasi, komunikasi, dan edukasi yang dapat diakses oleh siswa, orang tua, guru, serta masyarakat luas. Di sini, Anda dapat menemukan berbagai informasi terkait kegiatan sekolah, prestasi siswa, program unggulan, serta berita terbaru yang menjadi bagian dari perjalanan kami di dunia pendidikan.</p>
@@ -26,110 +27,97 @@
             </div>
         </div>
         <!-- SECTION BERITA -->
-        <div class="row my-3" >
-            <div class="col-12 text-center my-2">
-                <h2>Berita</h2>
-                <div class="row">
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="img/SR.jpeg">
-                            </div>
-                            <div class="card-body">
-                                <h6>Honda Resmikan Safety Riding Lab di SMKN 4 Tasikmalaya</h6>
-                                <a href="https://www.pikiran-rakyat.com/otomotif/pr-018109177/honda-resmikan-safety-riding-lab-di-smkn-4-tasikmalaya-ciptakan-bibit-keselamatan-pada-gen-z?page=all" class="btn btn-outline-primary btn-sm">Baca Selengkapnya</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="img/penyuluhan.jpg">
-                            </div>
-                            <div class="card-body">
-                                <h6>Penyuluhan Tentang Knalpot Brong dan Geng Motor</h6>
-                                <a href="https://newstasikmalaya.com/tag/smkn-4-kota-tasikmalaya" class="btn btn-outline-primary btn-sm">Baca Selengkapnya</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="img/jobfair.jpg">
-                            </div>
-                            <div class="card-body">
-                                <h6>Job Fair 2023 Di SMKN 4 Tasikmalaya</h6>
-                                <a href="https://ruangatas.com/smkn-4-tasikmalaya-gelar-job-fair-2023-harapkan-angka-pengangguran-di-tasikmalaya-berkurang/" class="btn btn-outline-primary btn-sm">Baca Selengkapnya</a>
-                            </div>
-                        </div>
-                    </div>
+                <div class="row justify-content center text-center my-5">
+            <div class="col-12">
+                <h2 style="font-weight: bold;">BERITA</h2>
+            </div>
+                </div>
+
+        <div class="row justify-content center text-center my-5">
+            <div class="col-4 ">
+                <div class="card shadow border border-light">
+                <div class="card-body card-img-top mx-auto d-blok"><img src="/img/SR.jpeg" class="card-img-top mx-auto d-blok" alt="..." style="width: 250px; height: 150px; object-fit: contain;">
+                    <h5 class="text-title my-2" style="font-weight: bold">Peresmian safety riding lab</h5>
+                    <a href="https://www.pikiran-rakyat.com/otomotif/pr-018109177/honda-resmikan-safety-riding-lab-di-smkn-4-tasikmalaya-ciptakan-bibit-keselamatan-di-jawa-barat?page=all" class="btn btn-outline-primary">Selengkapnya</a>
+                </div>
                 </div>
             </div>
-        </div>
+            <div class="col-4">
+                <div class="card shadow border border-light">
+                <div class="card-body card-img-top mx-auto d-blok"><img src="/img/jobfair.jpg" class="card-img-top mx-auto d-blok" alt="..." style="width: 250px; height: 150px; object-fit: contain;">
+                    <h5 class="text-title my-2" style="font-weight: bold">Jobfair di SMKN 4 Tasikmalaya</h5>
+                    <a href="https://ruangatas.com/smkn-4-tasikmalaya-gelar-job-fair-2023-harapkan-angka-pengangguran-di-tasikmalaya-berkurang/" class="btn btn-outline-primary">Selengkapnya</a>
+                </div>
+                </div>
+            </div>
+            <div class="col-4">
+                <div class="card shadow border border-light">
+                <div class="card-body card-img-top mx-auto d-blok"><img src="/img/CRE.png" class="card-img-top mx-auto d-blok" alt="..." style="width: 250px; height: 150px; object-fit: contain;">
+                    <h5 class="text-title my-2" style="font-weight: bold">Expo Creanova</h5>
+                    <a href="https://radartasik.id/2023/03/02/siswa-smkn-4-tasikmalaya-adu-inovasi-dan-kreativitas-di-expo-creanova/" class="btn btn-outline-primary">Selengkapnya</a>
+                </div>
+                </div>
+            </div>
+
+            
+        
         <!-- TUTUP SECTION BERITA -->
 
-        <!-- SECTION GALERI -->
-        <div class="row my-3" >
-            <div class="col-12 text-center">
-                <h2>Galeri</h2>
-                <div class="row">
-                    <div class="col-3">
-                        <img width="300px" height="200px" src="img/pd.jpeg">
-                    </div>
-                    <div class="col-3">
-                        <img width="300px" height="200px" src="img/futsal.jpeg">
-                    </div>
-                    <div class="col-3">
-                        <img width="300px" height="200px" src="img/penyuluhan.jpg">
-                    </div>
-                    <div class="col-3">
-                        <img width="300px" height="200px" src="img/jobfair.jpg">
-                    </div>
-                    <div class="row my-3">
-                        <div class="col-12">
-                            <a href="/galeri" class="btn btn-outline-primary btn-sm">Lihat Lebih Banyak</a>
-                        </div>
-                    </div>
-                </div>
+        {{-- <!-- SECTION GALERI -->
+        <div class="row justify-content-center text-center my-5">
+            <h2 style="font-weight: bold">GALERI</h2>
             </div>
-        </div>
-        <!-- TUTUP SECTION GALERI -->
+            <div class="col-3">
+                <img src="/img/jobfair2.jpg" style="width: 300px; height: 200px; border-radius: 10px;">
+            </div>
+            <div class="col-3">
+                <img src="/img/jobfair2.jpg" style="width: 300px; height: 200px; border-radius: 10px;">
+            </div>
+            <div class="col-3">
+                <img src="/img/jobfair2.jpg" style="width: 300px; height: 200px; border-radius: 10px;">
+            </div>
+            <div class="col-3">
+                <img src="/img/jobfair2.jpg" style="width: 300px; height: 200px; border-radius: 10px;">
+            </div>
+        
+        <!-- TUTUP SECTION GALERI --> --}}
 
         <!-- SECTION STATISTIK -->
-        <div class="row my-3 text-center" >
+        <div class="row my-5 text-center" >
             <div class="col-12 ">
-                <h2>STATISTIK</h2>
+                <h2 style="font-weight: bold;">STATISTIK</h2>
             </div>
+        </div>
             <div class="row">
                 <div class="col-3">
                     <div class="card">
                         <div class="card-body bg-warning ">
-                            <h2>100</h2>
-                            guru
+                            <h2 style="font-weight: bold;">100</h2>
+                            <p style="font-size: medium;">Guru</p>
                         </div>
                     </div>
                 </div>
                 <div class="col-3">
                     <div class="card">
                         <div class="card-body bg-success">
-                            <h2>1479</h2>
-                            siswa
+                            <h2 style="font-weight: bold;">1500</h2>
+                            <p style="font-size: medium;">Siswa</p>
                         </div>
                     </div>
                 </div>
                 <div class="col-3">
                     <div class="card">
                         <div class="card-body bg-danger">
-                            <h2>45</h2>
-                            rombel
+                            <h2 style="font-weight: bold;">45</h2>
+                            <p style="font-size: medium;">Rombel</p>
                         </div>
                     </div>
                 </div>
                 <div class="col-3">
                     <div class="card">
                         <div class="card-body bg-primary ">
-                            <h2>5</h2>
-                            jurusan
+                            <h2 style="font-weight: bold;">5</h2>
+                            <p style="font-size: medium;">jurusan</p>
                         </div>
                     </div>
                 </div>

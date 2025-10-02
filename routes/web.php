@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\EskulController;
+use App\Http\Controllers\GaleriController;
 use App\Http\Controllers\ProfilController;
 use Illuminate\Support\Facades\Route;
 
@@ -12,9 +13,7 @@ Route::get('/profil',[ProfilController::class, 'profil']);
 
 Route::get('/eskul', [EskulController::class,'eskul']);
 
-Route::get('/galeri', function () {
-    return view('galeri');
-});
+Route::get('/galeri', [GaleriController::class,'galeri']);
 
 Route::get('/kontak', function () {
     return view('kontak');

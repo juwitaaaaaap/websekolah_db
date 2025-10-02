@@ -11,8 +11,9 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('eskuls', function (Blueprint $table) {
+        Schema::create('galers', function (Blueprint $table) {
             $table->id();
+            $table->string('foto');
             $table->timestamps();
         });
     }
@@ -22,6 +23,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('eskuls');
+        Schema::dropIfExists('galers');
     }
 };
